@@ -1,0 +1,99 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html><head><meta charset="UTF-8"></head><body><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Relaybox conceptual system architecture</title>
+  <desc id="desc">A four-layer architecture showing the client, application, data and integration layers.</desc>
+
+  <defs>
+    <lineargradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#20221e"></stop>
+      <stop offset="100%" stop-color="#11120f"></stop>
+    </lineargradient>
+    <lineargradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c5f467"></stop>
+      <stop offset="100%" stop-color="#a8df42"></stop>
+    </lineargradient>
+    <marker id="arrow" markerwidth="10" markerheight="10" refx="8" refy="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#c5f467"></path>
+    </marker>
+    <style>
+      .heading { font: 600 30px Arial, sans-serif; fill: #f5f5ef; }
+      .subheading { font: 13px Arial, sans-serif; fill: #a4a69c; letter-spacing: 2px; }
+      .layer-title { font: 600 20px Arial, sans-serif; fill: #f5f5ef; }
+      .layer-sub { font: 14px Arial, sans-serif; fill: #b6b8ae; }
+      .number { font: 600 12px Arial, sans-serif; fill: #171816; }
+      .small { font: 12px Arial, sans-serif; fill: #c5f467; letter-spacing: 1px; }
+      .layer { fill: #292c27; stroke: #41453b; stroke-width: 1.5; }
+      .node { fill: #34382f; stroke: #515748; stroke-width: 1; }
+      .connector { fill: none; stroke: #c5f467; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1200" height="900" rx="24" fill="url(#bg)"></rect>
+
+  <text x="80" y="90" class="subheading">PRODUCT ENGINEERING / SYSTEM DESIGN</text>
+  <text x="80" y="145" class="heading">Relaybox architecture</text>
+  <rect x="80" y="172" width="55" height="4" rx="2" fill="url(#accent)"></rect>
+  <text x="80" y="215" class="subheading">CONCEPTUAL SYSTEM OVERVIEW · VERSION 01</text>
+
+  <!-- Client -->
+  <rect x="80" y="265" width="1040" height="115" rx="15" class="layer"></rect>
+  <circle cx="125" cy="322" r="20" fill="#c5f467"></circle>
+  <text x="125" y="326" text-anchor="middle" class="number">01</text>
+  <text x="170" y="310" class="small">PRESENTATION</text>
+  <text x="170" y="344" class="layer-title">Client layer</text>
+
+  <rect x="590" y="290" width="220" height="62" rx="9" class="node"></rect>
+  <text x="700" y="315" text-anchor="middle" class="layer-title" style="font-size:15px">Web application</text>
+  <text x="700" y="337" text-anchor="middle" class="layer-sub">Responsive interface</text>
+
+  <rect x="835" y="290" width="240" height="62" rx="9" class="node"></rect>
+  <text x="955" y="315" text-anchor="middle" class="layer-title" style="font-size:15px">User experience</text>
+  <text x="955" y="337" text-anchor="middle" class="layer-sub">Views and interactions</text>
+
+  <!-- Connector -->
+  <path d="M600 380 V425" class="connector"></path>
+  <text x="620" y="410" class="small">API REQUESTS</text>
+
+  <!-- Application -->
+  <rect x="80" y="440" width="1040" height="125" rx="15" class="layer"></rect>
+  <circle cx="125" cy="502" r="20" fill="#c5f467"></circle>
+  <text x="125" y="506" text-anchor="middle" class="number">02</text>
+  <text x="170" y="488" class="small">CORE LOGIC</text>
+  <text x="170" y="522" class="layer-title">Application layer</text>
+
+  <rect x="480" y="465" width="180" height="72" rx="9" class="node"></rect>
+  <text x="570" y="494" text-anchor="middle" class="layer-title" style="font-size:15px">API</text>
+  <text x="570" y="516" text-anchor="middle" class="layer-sub">Request handling</text>
+
+  <rect x="680" y="465" width="180" height="72" rx="9" class="node"></rect>
+  <text x="770" y="494" text-anchor="middle" class="layer-title" style="font-size:15px">Business logic</text>
+  <text x="770" y="516" text-anchor="middle" class="layer-sub">Workflow rules</text>
+
+  <rect x="880" y="465" width="195" height="72" rx="9" class="node"></rect>
+  <text x="977" y="494" text-anchor="middle" class="layer-title" style="font-size:15px">Authentication</text>
+  <text x="977" y="516" text-anchor="middle" class="layer-sub">Identity and access</text>
+
+  <!-- Connectors -->
+  <path d="M600 565 V620 H350 V650" class="connector"></path>
+  <path d="M600 620 H850 V650" class="connector"></path>
+  <text x="615" y="609" class="small">DATA OPERATIONS</text>
+
+  <!-- Data -->
+  <rect x="80" y="665" width="500" height="145" rx="15" class="layer"></rect>
+  <circle cx="125" cy="710" r="20" fill="#c5f467"></circle>
+  <text x="125" y="714" text-anchor="middle" class="number">03</text>
+  <text x="170" y="705" class="small">PERSISTENCE</text>
+  <text x="170" y="740" class="layer-title">Data layer</text>
+  <text x="170" y="772" class="layer-sub">Database · Workspace records · User data</text>
+
+  <!-- Integrations -->
+  <rect x="620" y="665" width="500" height="145" rx="15" class="layer"></rect>
+  <circle cx="665" cy="710" r="20" fill="#c5f467"></circle>
+  <text x="665" y="714" text-anchor="middle" class="number">04</text>
+  <text x="710" y="705" class="small">EXTENSIBILITY</text>
+  <text x="710" y="740" class="layer-title">Integration layer</text>
+  <text x="710" y="772" class="layer-sub">External services · Webhooks · APIs</text>
+
+  <text x="80" y="855" class="subheading">FORGE / RELAYBOX · PROPOSED ARCHITECTURE, NOT A DEPLOYED SYSTEM</text>
+</svg>
+</body></html>

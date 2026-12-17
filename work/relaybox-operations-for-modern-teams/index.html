@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Relaybox - Webhook Inbox for Developers</title>
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://stolencenturies.github.io/forge-studio-showcase/work/relaybox-operations-for-modern-teams/">
+<meta name="description" content="Relaybox is a lightweight webhook inbox for developers, with a local dashboard to receive, inspect, search, and manage incoming webhook events.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Relaybox - Webhook Inbox for Developers">
+<meta property="og:description" content="Relaybox is a lightweight webhook inbox for developers, with a local dashboard to receive, inspect, search, and manage incoming webhook events.">
+<meta property="og:site_name" content="FORGE Studio">
+<meta property="og:url" content="https://stolencenturies.github.io/forge-studio-showcase/work/relaybox-operations-for-modern-teams/">
+<meta property="og:image" content="https://stolencenturies.github.io/forge-studio-showcase/wp-content/uploads/2026/12/01-event-inbox.png">
+<meta property="og:image:alt" content="FORGE Studio digital product showcase">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Relaybox - Webhook Inbox for Developers">
+<meta name="twitter:description" content="Relaybox is a lightweight webhook inbox for developers, with a local dashboard to receive, inspect, search, and manage incoming webhook events.">
+<meta name="twitter:image" content="https://stolencenturies.github.io/forge-studio-showcase/wp-content/uploads/2026/12/01-event-inbox.png">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://stolencenturies.github.io/forge-studio-showcase/#organization","name":"FORGE Studio","url":"https://stolencenturies.github.io/forge-studio-showcase/"},{"@type":"WebSite","@id":"https://stolencenturies.github.io/forge-studio-showcase/#website","url":"https://stolencenturies.github.io/forge-studio-showcase/","name":"FORGE Studio","publisher":{"@id":"https://stolencenturies.github.io/forge-studio-showcase/#organization"},"inLanguage":"en-US"}]}
+</script>
+
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #FFFFFF;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--ink: #171816;--wp--preset--color--paper: #F5F5F0;--wp--preset--color--lime: #C5F467;--wp--preset--color--muted: #85877F;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.682), 20px);--wp--preset--font-size--large: clamp(22.041px, 1.378rem + ((1vw - 3.2px) * 1.586), 36px);--wp--preset--font-size--x-large: clamp(25.014px, 1.563rem + ((1vw - 3.2px) * 1.93), 42px);--wp--preset--font-family--system-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--spacing--small: 12px;--wp--preset--spacing--medium: 24px;--wp--preset--spacing--large: 48px;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 760px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-flow > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-constrained > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{background-color: #F5F5F0;color: #171816;font-family: var(--wp--preset--font-family--system-sans);font-size: clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.227), 16px);line-height: 1.6;padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-ink-color{color: var(--wp--preset--color--ink) !important;}.has-paper-color{color: var(--wp--preset--color--paper) !important;}.has-lime-color{color: var(--wp--preset--color--lime) !important;}.has-muted-color{color: var(--wp--preset--color--muted) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-ink-background-color{background-color: var(--wp--preset--color--ink) !important;}.has-paper-background-color{background-color: var(--wp--preset--color--paper) !important;}.has-lime-background-color{background-color: var(--wp--preset--color--lime) !important;}.has-muted-background-color{background-color: var(--wp--preset--color--muted) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-ink-border-color{border-color: var(--wp--preset--color--ink) !important;}.has-paper-border-color{border-color: var(--wp--preset--color--paper) !important;}.has-lime-border-color{border-color: var(--wp--preset--color--lime) !important;}.has-muted-border-color{border-color: var(--wp--preset--color--muted) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-system-sans-font-family{font-family: var(--wp--preset--font-family--system-sans) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel="stylesheet" id="forge-studio-style-css" href="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/style.css?ver=1.0.0" media="all">
+<link rel="stylesheet" id="forge-studio-main-css" href="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/assets/css/main.css?ver=1.0.0" media="all">
+<link rel="stylesheet" id="forge-studio-project-css" href="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/assets/css/project.css?ver=1.0.0" media="all">
+<meta name="generator" content="WordPress 7.2">
+<script>(() => {
+	if (window.parent === window) return;
+	let hostOrigin;
+	let apple;
+	let navigationId;
+	const reportAdminBar = () => {
+		if (!hostOrigin) return;
+		window.parent.postMessage({ type: 'studio:preview:admin-bar-state', visible: (() => {
+	if (document.contentType && document.contentType !== 'text/html') return null;
+	const bar = document.getElementById('wpadminbar');
+	if (!bar) return false;
+	if (bar.checkVisibility) return bar.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true });
+	const style = getComputedStyle(bar);
+	return bar.getClientRects().length > 0 && style.visibility === 'visible' && style.opacity !== '0';
+})(), url: location.href, title: document.title, navigationId }, hostOrigin);
+	};
+	window.addEventListener('pagehide', () => {
+		if (hostOrigin) window.parent.postMessage({ type: 'studio:preview:navigating', navigationId }, hostOrigin);
+	});
+	window.addEventListener('pageshow', reportAdminBar);
+	window.addEventListener('hashchange', reportAdminBar);
+	window.addEventListener('popstate', reportAdminBar);
+	window.addEventListener('message', (event) => {
+		if (event.source !== window.parent) return;
+		if (event.data?.type === 'studio:preview:read-admin-bar') {
+			if (event.origin === hostOrigin) reportAdminBar();
+			return;
+		}
+		if (event.data?.type === 'studio:preview:login') {
+			if (!hostOrigin || event.origin !== hostOrigin || location.pathname.split('/').some((part) => ['wp-admin', 'wp-login.php', 'wp-signup.php', 'wp-activate.php'].includes(part))) return;
+			const login = new URL('/studio-auto-login', location.href);
+			login.searchParams.set('redirect_to', location.href);
+			location.assign(login.toString());
+			return;
+		}
+		if (event.data?.type !== 'studio:preview-shortcuts:init') return;
+		if ((!event.origin.startsWith('http://') && !event.origin.startsWith('https://')) || typeof event.data.apple !== 'boolean') return;
+		hostOrigin = event.origin;
+		apple = event.data.apple;
+		navigationId = event.data.navigationId;
+		reportAdminBar();
+	});
+	document.addEventListener('keydown', (event) => {
+		if (!hostOrigin || location.pathname.split('/').includes('wp-admin')) return;
+		const primary = apple ? event.metaKey && !event.ctrlKey : event.ctrlKey && !event.metaKey;
+		if (!primary || event.altKey || event.shiftKey || event.repeat || event.isComposing || event.getModifierState('AltGraph')) return;
+		if (event.code !== 'KeyK') return;
+		event.preventDefault();
+		event.stopPropagation();
+		window.parent.postMessage({ type: 'studio:preview-shortcuts:command-palette' }, hostOrigin);
+	}, true);
+	const openLinkInTab = (event) => {
+		if (!hostOrigin || !event.isTrusted || event.defaultPrevented || event.altKey || event.shiftKey) return;
+		const primary = apple ? event.metaKey && !event.ctrlKey : event.ctrlKey && !event.metaKey;
+		if (!(event.type === 'click' ? event.button === 0 && primary : event.button === 1)) return;
+		const link = event.composedPath().find((element) => element instanceof HTMLAnchorElement);
+		if (!link || !link.hasAttribute('href') || link.hasAttribute('download') || !URL.canParse(link.href)) return;
+		const url = new URL(link.href);
+		if (url.origin !== location.origin || !['http:', 'https:'].includes(url.protocol)) return;
+		event.preventDefault();
+		window.parent.postMessage({ type: 'studio:preview:open-link', url: url.href, navigationId }, hostOrigin);
+	};
+	document.addEventListener('click', openLinkInTab);
+	document.addEventListener('auxclick', openLinkInTab);
+})();</script></head>
+
+<body class="wp-singular forge_project-template-default single single-forge_project postid-9 wp-embed-responsive wp-theme-forge-studio">
+
+<a class="skip-link" href="#main-content">
+    Skip to content</a>
+
+<div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress-bar"></span>
+</div>
+
+<header class="site-header">
+    <div class="container header-inner">
+
+        <a class="brand" href="https://stolencenturies.github.io/forge-studio-showcase/" aria-label="FORGE home">
+            <span class="brand-mark">F.</span>
+            <span class="brand-name">FORGE<span class="brand-period">.</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Primary navigation">
+            <ul id="menu-forge-main-navigation" class="nav-list"><li id="menu-item-39" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-39"><a href="https://stolencenturies.github.io/forge-studio-showcase/">Home</a></li>
+<li id="menu-item-40" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-40"><a href="https://stolencenturies.github.io/forge-studio-showcase/work/">Projects</a></li>
+<li id="menu-item-41" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-41"><a href="https://stolencenturies.github.io/forge-studio-showcase/contact/">Contact</a></li>
+</ul>
+            <a class="header-cta" href="https://stolencenturies.github.io/forge-studio-showcase/contact/">
+                Start a project <span aria-hidden="true">↗</span>
+            </a>
+        </nav>
+
+    </div>
+</header>
+
+<main id="main-content" class="project-single">
+
+            
+        
+        <article class="project-article project-slug-relaybox-operations-for-modern-teams post-9 forge_project type-forge_project status-publish has-post-thumbnail hentry forge_project_category-developer-tools forge_project_category-saas-web-apps">
+
+            <div class="container project-container">
+
+                <!-- Back navigation -->
+                <a class="project-back-link" href="https://stolencenturies.github.io/forge-studio-showcase/work/" aria-label="Back to all FORGE projects">
+                    <span aria-hidden="true">←</span>
+                    Back to all work
+                </a>
+
+                <!-- Project introduction -->
+                <header class="project-header">
+
+                    <div class="project-header-kicker">
+
+                        <span class="section-label">
+                            FORGE / SELECTED WORK
+                        </span>
+
+                        
+                            <div class="project-category-list" aria-label="Project categories">
+
+                                
+                                    <span class="project-category-tag">
+                                        Developer Tools                                    </span>
+
+                                
+                                    <span class="project-category-tag">
+                                        SaaS &amp; Web Apps                                    </span>
+
+                                
+                            </div>
+
+                        
+                    </div>
+
+                    <h1 class="project-title">
+                        Relaybox — A webhook inbox for developers                    </h1>
+
+                    
+                    <div class="project-header-meta">
+                        <span>PRODUCT CASE STUDY</span>
+                        <span aria-hidden="true">/</span>
+                        <span>FORGE DIGITAL PRODUCT STUDIO</span>
+                    </div>
+
+                </header>
+
+                <!-- Featured visual -->
+                
+                    <figure class="project-featured-image">
+
+                        <img width="1907" height="956" src="https://stolencenturies.github.io/forge-studio-showcase/wp-content/uploads/2026/12/01-event-inbox.png" class="attachment-full size-full wp-post-image" alt="" loading="eager" fetchpriority="high" decoding="async" srcset="https://stolencenturies.github.io/forge-studio-showcase/wp-content/uploads/2026/12/01-event-inbox.png 1907w, https://stolencenturies.github.io/forge-studio-showcase/wp-content/uploads/2026/12/01-event-inbox-300x150.png 300w, https://stolencenturies.github.io/forge-studio-showcase/wp-content/uploads/2026/12/01-event-inbox-1024x513.png 1024w, https://stolencenturies.github.io/forge-studio-showcase/wp-content/uploads/2026/12/01-event-inbox-768x385.png 768w, https://stolencenturies.github.io/forge-studio-showcase/wp-content/uploads/2026/12/01-event-inbox-1536x770.png 1536w" sizes="(max-width: 1907px) 100vw, 1907px">
+                    </figure>
+
+                
+                <!-- Project overview -->
+                
+                    <section class="project-overview" aria-label="Project overview">
+
+                        <div class="project-overview-heading">
+                            <span class="section-label">PROJECT OVERVIEW</span>
+                        </div>
+
+                        <div class="project-overview-details">
+
+                                                            <div class="project-detail">
+                                    <span class="project-detail-label">PROJECT TYPE</span>
+                                    <span class="project-detail-value">
+                                        SaaS / Web App                                    </span>
+                                </div>
+                            
+                                                            <div class="project-detail">
+                                    <span class="project-detail-label">YEAR</span>
+                                    <span class="project-detail-value">
+                                        2026                                    </span>
+                                </div>
+                            
+                                                            <div class="project-detail">
+                                    <span class="project-detail-label">ROLE</span>
+                                    <span class="project-detail-value">
+                                        Product Engineering                                    </span>
+                                </div>
+                            
+                                                            <div class="project-detail">
+                                    <span class="project-detail-label">STATUS</span>
+                                    <span class="project-detail-value">
+                                        Concept                                    </span>
+                                </div>
+                            
+                        </div>
+
+                        
+                            <div class="project-technologies">
+                                <span class="project-detail-label">BUILT WITH</span>
+
+                                <div class="project-tech-list">
+
+                                    
+                                        <span class="project-tech-tag">
+                                            WordPress                                        </span>
+
+                                    
+                                        <span class="project-tech-tag">
+                                            PHP                                        </span>
+
+                                    
+                                        <span class="project-tech-tag">
+                                            JavaScript                                        </span>
+
+                                    
+                                        <span class="project-tech-tag">
+                                            REST API                                        </span>
+
+                                    
+                                </div>
+                            </div>
+
+                        
+                        
+                    </section>
+
+                                <!-- Case study content -->
+                <section class="project-content">
+
+                    <header class="project-content-label">
+                        <span class="section-label">THE CASE STUDY</span>
+
+                        <h2>Behind the product.</h2>
+
+                        <p class="project-content-caption">
+                            The problem, the thinking, and the engineering behind this project.
+                        </p>
+                    </header>
+
+                    <div class="project-content-body">
+
+                        <style>
+/* ==========================================
+   FORGE — RELAYBOX COMPLETE CASE STUDY
+========================================== */
+<p>.project-slug-relaybox .relaybox-case {
+    --rb-ink: #171914;
+    --rb-muted: #686b63;
+    --rb-border: #deded8;
+    --rb-surface: #f7f8f3;
+    --rb-lime: #a3e635;
+    color: var(--rb-ink);
+}
+<p>.project-slug-relaybox .relaybox-case * {
+    box-sizing: border-box;
+}
+<p>.project-slug-relaybox .rb-section {
+    margin: 88px 0;
+}
+<p>.project-slug-relaybox .rb-kicker {
+    display: block;
+    margin-bottom: 14px;
+    color: #718b35;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .13em;
+}
+<p>.project-slug-relaybox .rb-heading {
+    max-width: 760px;
+    margin-bottom: 32px;
+}
+<p>.project-slug-relaybox .rb-heading h2 {
+    margin: 0 0 16px;
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.12;
+    letter-spacing: -.035em;
+}
+<p>.project-slug-relaybox .rb-heading p {
+    max-width: 680px;
+    margin: 0;
+    color: var(--rb-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+<p>.project-slug-relaybox .rb-copy {
+    max-width: 760px;
+    color: var(--rb-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+<p>.project-slug-relaybox .rb-copy p {
+    margin: 0 0 18px;
+}
+<p>.project-slug-relaybox .rb-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 32px;
+}
+<p>.project-slug-relaybox .rb-feature-card {
+    padding: 26px;
+    border: 1px solid var(--rb-border);
+    border-radius: 16px;
+    background: var(--rb-surface);
+}
+<p>.project-slug-relaybox .rb-feature-card span {
+    display: block;
+    margin-bottom: 18px;
+    color: #718b35;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .1em;
+}
+<p>.project-slug-relaybox .rb-feature-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+<p>.project-slug-relaybox .rb-feature-card p {
+    margin: 0;
+    color: var(--rb-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+<p>/* Screenshots */
+<p>.project-slug-relaybox .rb-screenshot {
+    margin: 30px 0;
+    overflow: hidden;
+    border: 1px solid var(--rb-border);
+    border-radius: 16px;
+    background: #f2f2ed;
+}
+<p>.project-slug-relaybox .rb-screenshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    transition: transform 300ms ease;
+}
+<p>.project-slug-relaybox .rb-screenshot:hover img {
+    transform: scale(1.012);
+}
+<p>.project-slug-relaybox .rb-screenshot figcaption {
+    padding: 13px 18px;
+    border-top: 1px solid var(--rb-border);
+    color: var(--rb-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+<p>/* Architecture */
+<p>.project-slug-relaybox .rb-architecture {
+    padding: 30px;
+    border: 1px solid var(--rb-border);
+    border-radius: 20px;
+    background: #f8f9f4;
+}
+<p>.project-slug-relaybox .rb-architecture-flow {
+    display: grid;
+    grid-template-columns: 1fr 42px 1fr 42px 1fr;
+    align-items: center;
+    gap: 10px;
+}
+<p>.project-slug-relaybox .rb-node {
+    min-width: 0;
+    padding: 24px 18px;
+    border: 1px solid var(--rb-border);
+    border-radius: 14px;
+    background: #fff;
+}
+<p>.project-slug-relaybox .rb-node-number {
+    display: block;
+    margin-bottom: 18px;
+    color: #718b35;
+    font-size: 11px;
+    font-weight: 800;
+}
+<p>.project-slug-relaybox .rb-node h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    line-height: 1.3;
+}
+<p>.project-slug-relaybox .rb-node p {
+    margin: 0;
+    color: var(--rb-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+<p>.project-slug-relaybox .rb-node-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 18px;
+}
+<p>.project-slug-relaybox .rb-node-tags span {
+    padding: 5px 8px;
+    border-radius: 5px;
+    background: #eef2e6;
+    color: #53633a;
+    font-size: 10px;
+    font-weight: 700;
+}
+<p>.project-slug-relaybox .rb-connector {
+    color: #718b35;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+}
+<p>.project-slug-relaybox .rb-architecture-caption {
+    margin: 24px 0 0;
+    color: var(--rb-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+<p>/* API Reference */
+<p>.project-slug-relaybox .rb-api-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--rb-border);
+    border-radius: 14px;
+}
+<p>.project-slug-relaybox .rb-api-table {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+<p>.project-slug-relaybox .rb-api-table th {
+    padding: 16px;
+    background: #f2f4ed;
+    color: #55594e;
+    text-align: left;
+    font-size: 11px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+<p>.project-slug-relaybox .rb-api-table td {
+    padding: 16px;
+    border-top: 1px solid var(--rb-border);
+    color: var(--rb-muted);
+    text-align: left;
+}
+<p>.project-slug-relaybox .rb-api-table code {
+    color: var(--rb-ink);
+    font-size: 12px;
+    font-weight: 700;
+}
+<p>.project-slug-relaybox .rb-method {
+    display: inline-block;
+    min-width: 58px;
+    padding: 6px 8px;
+    border-radius: 5px;
+    background: #edf4df;
+    color: #526b26;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 800;
+}
+<p>.project-slug-relaybox .rb-method.post {
+    background: #e9efff;
+    color: #405a9a;
+}
+<p>.project-slug-relaybox .rb-method.delete {
+    background: #fae9e5;
+    color: #a04434;
+}
+<p>.project-slug-relaybox .rb-api-note {
+    margin-top: 18px;
+    color: var(--rb-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+<p>/* Engineering decisions */
+<p>.project-slug-relaybox .rb-engineering-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+<p>.project-slug-relaybox .rb-engineering-card {
+    padding: 26px;
+    border: 1px solid var(--rb-border);
+    border-radius: 16px;
+    background: var(--rb-surface);
+    transition: transform 200ms ease, border-color 200ms ease;
+}
+<p>.project-slug-relaybox .rb-engineering-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--rb-lime);
+}
+<p>.project-slug-relaybox .rb-engineering-number {
+    display: block;
+    margin-bottom: 22px;
+    color: #718b35;
+    font-size: 13px;
+    font-weight: 800;
+}
+<p>.project-slug-relaybox .rb-engineering-card h3 {
+    margin: 0 0 10px;
+    font-size: 19px;
+}
+<p>.project-slug-relaybox .rb-engineering-card p {
+    margin: 0;
+    color: var(--rb-muted);
+    font-size: 13px;
+    line-height: 1.85;
+}
+<p>/* Roadmap */
+<p>.project-slug-relaybox .rb-roadmap-list {
+    border-top: 1px solid var(--rb-border);
+}
+<p>.project-slug-relaybox .rb-roadmap-item {
+    display: grid;
+    grid-template-columns: 55px minmax(0, 1fr);
+    gap: 20px;
+    padding: 28px 12px;
+    border-bottom: 1px solid var(--rb-border);
+}
+<p>.project-slug-relaybox .rb-roadmap-index {
+    color: #718b35;
+    font-size: 14px;
+    font-weight: 800;
+}
+<p>.project-slug-relaybox .rb-roadmap-item h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+<p>.project-slug-relaybox .rb-roadmap-item p {
+    max-width: 680px;
+    margin: 0;
+    color: var(--rb-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+<p>.project-slug-relaybox .rb-roadmap-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #718b35;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .1em;
+}
+<p>/* Learning and disclosure */
+<p>.project-slug-relaybox .rb-learning {
+    padding: 34px;
+    border-radius: 18px;
+    background: #f1f5e9;
+}
+<p>.project-slug-relaybox .rb-learning h2 {
+    margin: 0 0 20px;
+    font-size: clamp(27px, 4vw, 38px);
+}
+<p>.project-slug-relaybox .rb-learning ul {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--rb-muted);
+    font-size: 14px;
+    line-height: 2;
+}
+<p>.project-slug-relaybox .rb-disclosure {
+    margin-top: 45px;
+    padding: 20px 22px;
+    border-left: 3px solid #a3e635;
+    background: #f7f8f3;
+    color: var(--rb-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+<p>/* Responsive */
+<p>@media (max-width: 760px) {
+    .project-slug-relaybox .rb-architecture-flow {
+        grid-template-columns: 1fr;
+    }
+<p>    .project-slug-relaybox .rb-connector {
+        transform: rotate(90deg);
+        padding: 4px;
+    }
+}
+<p>@media (max-width: 620px) {
+    .project-slug-relaybox .rb-section {
+        margin: 62px 0;
+    }
+<p>    .project-slug-relaybox .rb-feature-grid,
+    .project-slug-relaybox .rb-engineering-grid {
+        grid-template-columns: 1fr;
+    }
+<p>    .project-slug-relaybox .rb-architecture {
+        padding: 18px;
+    }
+<p>    .project-slug-relaybox .rb-roadmap-item {
+        grid-template-columns: 34px minmax(0, 1fr);
+        gap: 12px;
+        padding: 23px 4px;
+    }
+<p>    .project-slug-relaybox .rb-learning {
+        padding: 24px;
+    }
+}
+<p>@media (prefers-reduced-motion: reduce) {
+    .project-slug-relaybox .rb-screenshot img,
+    .project-slug-relaybox .rb-engineering-card {
+        transition: none;
+    }
+<p>    .project-slug-relaybox .rb-engineering-card:hover,
+    .project-slug-relaybox .rb-screenshot:hover img {
+        transform: none;
+    }
+}
+</style>
+<div class="relaybox-case">
+<p>    <!-- 01 — INTRODUCTION --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">PROJECT OVERVIEW</span>
+<h2>A clearer way to inspect webhooks.</h2>
+<p>
+                Relaybox is a lightweight webhook inbox for developers.<br>
+                It provides a local dashboard to receive, inspect,<br>
+                search, and manage incoming webhook events.
+            </p>
+</div>
+<div class="rb-copy">
+<p>
+                Webhooks allow applications to communicate when<br>
+                something happens. During development, however,<br>
+                inspecting incoming requests and understanding<br>
+                their payloads can become inconvenient.
+            </p>
+<p>
+                Relaybox explores a simple workflow: provide an<br>
+                endpoint, send it a request, and inspect the<br>
+                resulting event from a dedicated dashboard.
+            </p>
+</div>
+</section>
+<p>    <!-- 02 — CHALLENGE --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">THE CHALLENGE</span>
+<h2>Understanding incoming events shouldn’t be complicated.</h2>
+</div>
+<div class="rb-copy">
+<p>
+                Developers working with webhook integrations need<br>
+                a convenient way to inspect incoming requests,<br>
+                understand their payloads, and review what happened<br>
+                during development.
+            </p>
+<p>
+                Relaybox was built as an exploration of that<br>
+                developer experience: a single place to inspect<br>
+                event data and manage local webhook endpoints.
+            </p>
+</div>
+</section>
+<p>    <!-- 03 — PRODUCT --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">THE PRODUCT</span>
+<h2>One inbox. A complete event workflow.</h2>
+<p>
+                A local developer dashboard built around event<br>
+                visibility, endpoint management, and inspection.
+            </p>
+</div>
+<figure class="rb-screenshot">
+            <img decoding="async" src="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/assets/images/relaybox/01-event-inbox.png" alt="Relaybox webhook event inbox dashboard" loading="lazy"><figcaption>
+                The event inbox provides a central view of<br>
+                captured webhook requests.<br>
+            </figcaption></figure>
+</section>
+<p>    <!-- 04 — CORE FEATURES --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">CORE FEATURES</span>
+<h2>Built around the developer workflow.</h2>
+</div>
+<div class="rb-feature-grid">
+<article class="rb-feature-card">
+                <span>01 / INBOX</span>
+<h3>Event inspection</h3>
+<p>
+                    Review captured webhook requests, including<br>
+                    their methods, headers, paths, and payloads.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>02 / ENDPOINTS</span>
+<h3>Endpoint management</h3>
+<p>
+                    Create and manage local webhook endpoints<br>
+                    through the dashboard.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>03 / SEARCH</span>
+<h3>Find events faster</h3>
+<p>
+                    Search and filter events using available<br>
+                    request details such as method, status,<br>
+                    and endpoint.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>04 / ACTIVITY</span>
+<h3>Activity history</h3>
+<p>
+                    Review event activity and replay history<br>
+                    from the event inspection workflow.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>05 / REPLAY</span>
+<h3>Local replay records</h3>
+<p>
+                    Create a separate local inbox record based<br>
+                    on an existing event for inspection.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>06 / DOCUMENTATION</span>
+<h3>API reference</h3>
+<p>
+                    Explore available API routes and request<br>
+                    examples through the built-in reference.
+                </p>
+</article></div>
+</section>
+<p>    <!-- 05 — ENDPOINT MANAGEMENT --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">ENDPOINT MANAGEMENT</span>
+<h2>Manage webhook endpoints.</h2>
+<p>
+                Create and manage the endpoints that receive<br>
+                incoming requests in the local application.
+            </p>
+</div>
+<figure class="rb-screenshot">
+            <img decoding="async" src="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/assets/images/relaybox/02-endpoint-management.png" alt="Relaybox endpoint management interface" loading="lazy"><figcaption>
+                Endpoint management interface.<br>
+            </figcaption></figure>
+</section>
+<p>    <!-- 06 — EVENT INSPECTION --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">EVENT INSPECTION</span>
+<h2>See what actually arrived.</h2>
+<p>
+                Inspect the captured request details from the<br>
+                event dashboard.
+            </p>
+</div>
+<figure class="rb-screenshot">
+            <img decoding="async" src="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/assets/images/relaybox/03-event-inspector.png" alt="Relaybox event inspector showing request information" loading="lazy"><figcaption>
+                Event inspector showing captured request information.<br>
+            </figcaption></figure>
+</section>
+<p>    <!-- 07 — ACTIVITY TIMELINE --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">ACTIVITY TIMELINE</span>
+<h2>Keep track of what happened.</h2>
+<p>
+                Review recorded activity associated with events,<br>
+                including local replay history.
+            </p>
+</div>
+<figure class="rb-screenshot">
+            <img decoding="async" src="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/assets/images/relaybox/04-activity-timeline.png" alt="Relaybox activity timeline interface" loading="lazy"><figcaption>
+                Activity history inside the event workflow.<br>
+            </figcaption></figure>
+</section>
+<p>    <!-- 08 — API REFERENCE --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">API REFERENCE</span>
+<h2>Designed around a straightforward REST API.</h2>
+<p>
+                The frontend communicates with a small Express<br>
+                backend through dedicated API routes.
+            </p>
+</div>
+<figure class="rb-screenshot">
+            <img decoding="async" src="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/assets/images/relaybox/05-api-reference.png" alt="Relaybox API reference documentation" loading="lazy"><figcaption>
+                API reference and request documentation.<br>
+            </figcaption></figure>
+<div class="rb-api-wrap">
+<table class="rb-api-table">
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="rb-method">GET</span></td>
+<td><code>/api/health</code></td>
+<td>Check server health.</td>
+</tr>
+<tr>
+<td><span class="rb-method">GET</span></td>
+<td><code>/api/events</code></td>
+<td>Retrieve stored events.</td>
+</tr>
+<tr>
+<td><span class="rb-method">GET</span></td>
+<td><code>/api/endpoints</code></td>
+<td>Retrieve registered endpoints.</td>
+</tr>
+<tr>
+<td><span class="rb-method post">POST</span></td>
+<td><code>/api/endpoints</code></td>
+<td>Create an endpoint.</td>
+</tr>
+<tr>
+<td><span class="rb-method delete">DELETE</span></td>
+<td><code>/api/endpoints/:id</code></td>
+<td>Delete an endpoint.</td>
+</tr>
+<tr>
+<td><span class="rb-method post">POST</span></td>
+<td><code>/hooks/:endpoint</code></td>
+<td>Receive an incoming webhook.</td>
+</tr>
+<tr>
+<td><span class="rb-method post">POST</span></td>
+<td><code>/api/events/:id/replay</code></td>
+<td>Create a local replay record.</td>
+</tr>
+</tbody>
+</table></div>
+<p class="rb-api-note">
+            Note: the replay endpoint creates a separate local<br>
+            inbox record. It does not send a new HTTP request<br>
+            to an external webhook destination.
+        </p>
+</section>
+<p>    <!-- 09 — TECHNICAL ARCHITECTURE --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">TECHNICAL ARCHITECTURE</span>
+<h2>How Relaybox works.</h2>
+<p>
+                A React dashboard communicates with an Express API,<br>
+                which handles incoming requests and persists event<br>
+                information in local JSON files.
+            </p>
+</div>
+<div class="rb-architecture">
+<div class="rb-architecture-flow">
+<article class="rb-node">
+                    <span class="rb-node-number">01 / CLIENT</span>
+<h3>React Dashboard</h3>
+<p>
+                        The interface for browsing events,<br>
+                        managing endpoints, and inspecting<br>
+                        captured requests.
+                    </p>
+<div class="rb-node-tags">
+                        <span>React</span><br>
+                        <span>TypeScript</span><br>
+                        <span>Vite</span>
+                    </div>
+</article>
+<div class="rb-connector" aria-hidden="true">→</div>
+<article class="rb-node">
+                    <span class="rb-node-number">02 / SERVER</span>
+<h3>Express API</h3>
+<p>
+                        Handles API requests, receives webhooks,<br>
+                        validates endpoint creation, and<br>
+                        manages event records.
+                    </p>
+<div class="rb-node-tags">
+                        <span>Node.js</span><br>
+                        <span>Express</span><br>
+                        <span>REST API</span>
+                    </div>
+</article>
+<div class="rb-connector" aria-hidden="true">→</div>
+<article class="rb-node">
+                    <span class="rb-node-number">03 / STORAGE</span>
+<h3>Local JSON Files</h3>
+<p>
+                        Stores event and endpoint records<br>
+                        locally for this development<br>
+                        implementation.
+                    </p>
+<div class="rb-node-tags">
+                        <span>events.json</span><br>
+                        <span>endpoints.json</span>
+                    </div>
+</article></div>
+<p class="rb-architecture-caption">
+                Simplified representation of the local application<br>
+                architecture. This is not a diagram of deployed<br>
+                production infrastructure.
+            </p>
+</div>
+</section>
+<p>    <!-- 10 — ENGINEERING DECISIONS --></p>
+<p><!-- 10 — TECHNOLOGY STACK --></p>
+<section class="rb-section rb-stack-section">
+<div class="rb-heading">
+        <span class="rb-kicker">TECHNOLOGY STACK</span>
+<h2>A lightweight stack for a focused developer tool.</h2>
+<p>
+            Relaybox combines a typed frontend, a small<br>
+            Node.js backend, and local file persistence<br>
+            to create a straightforward development workflow.
+        </p>
+</div>
+<div class="rb-stack-grid">
+<article class="rb-stack-card">
+            <span class="rb-stack-index">01 / FRONTEND</span>
+<h3>Dashboard interface</h3>
+<p>
+                The client-side application used to browse<br>
+                events, manage endpoints, and inspect requests.
+            </p>
+<div class="rb-stack-tags">
+                <span>React</span><br>
+                <span>TypeScript</span><br>
+                <span>Vite</span>
+            </div>
+</article>
+<article class="rb-stack-card">
+            <span class="rb-stack-index">02 / BACKEND</span>
+<h3>Application server</h3>
+<p>
+                Handles incoming requests, endpoint management,<br>
+                event operations, and API responses.
+            </p>
+<div class="rb-stack-tags">
+                <span>Node.js</span><br>
+                <span>Express</span>
+            </div>
+</article>
+<article class="rb-stack-card">
+            <span class="rb-stack-index">03 / API</span>
+<h3>Communication layer</h3>
+<p>
+                Connects the frontend and backend through<br>
+                HTTP routes and JSON request and response data.
+            </p>
+<div class="rb-stack-tags">
+                <span>REST API</span><br>
+                <span>HTTP</span><br>
+                <span>JSON</span>
+            </div>
+</article>
+<article class="rb-stack-card">
+            <span class="rb-stack-index">04 / STORAGE</span>
+<h3>Local persistence</h3>
+<p>
+                Stores event and endpoint records in local<br>
+                JSON files for this development implementation.
+            </p>
+<div class="rb-stack-tags">
+                <span>events.json</span><br>
+                <span>endpoints.json</span>
+            </div>
+</article></div>
+<p class="rb-stack-note">
+        Stack shown reflects the current local implementation.<br>
+        A production database and hosted infrastructure<br>
+        have not yet been introduced.
+    </p>
+</section>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">UNDER THE HOOD</span>
+<h2>Engineering decisions.</h2>
+<p>
+                The implementation focuses on predictable request<br>
+                handling, basic data safeguards, and a manageable<br>
+                local development workflow.
+            </p>
+</div>
+<div class="rb-engineering-grid">
+<article class="rb-engineering-card">
+                <span class="rb-engineering-number">01</span>
+<h3>Input validation</h3>
+<p>
+                    Endpoint creation validates names, generates<br>
+                    endpoint slugs, and checks for duplicate<br>
+                    entries before saving.
+                </p>
+</article>
+<article class="rb-engineering-card">
+                <span class="rb-engineering-number">02</span>
+<h3>Request boundaries</h3>
+<p>
+                    JSON request bodies are limited to 256 KB,<br>
+                    and malformed JSON receives a client error.
+                </p>
+</article>
+<article class="rb-engineering-card">
+                <span class="rb-engineering-number">03</span>
+<h3>Header redaction</h3>
+<p>
+                    Selected sensitive headers, including<br>
+                    authorization, cookies, and API keys,<br>
+                    are redacted before event headers are stored.
+                </p>
+</article>
+<article class="rb-engineering-card">
+                <span class="rb-engineering-number">04</span>
+<h3>Local CORS policy</h3>
+<p>
+                    Cross-origin requests are restricted to<br>
+                    the local development frontend.
+                </p>
+</article>
+<article class="rb-engineering-card">
+                <span class="rb-engineering-number">05</span>
+<h3>File persistence</h3>
+<p>
+                    Local JSON updates use a temporary file<br>
+                    before replacing the existing data file.
+                </p>
+</article>
+<article class="rb-engineering-card">
+                <span class="rb-engineering-number">06</span>
+<h3>Bounded event history</h3>
+<p>
+                    The event store is capped at 500 records<br>
+                    to keep the lightweight implementation<br>
+                    manageable.
+                </p>
+</article></div>
+</section>
+<p>    <!-- 11 — CURRENT LIMITATIONS --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">CURRENT LIMITATIONS</span>
+<h2>What this version doesn’t do yet.</h2>
+<p>
+                Relaybox is a local development demonstration.<br>
+                Its current implementation has deliberate boundaries<br>
+                that should be addressed before production use.
+            </p>
+</div>
+<div class="rb-feature-grid">
+<article class="rb-feature-card">
+                <span>01 / ACCESS</span>
+<h3>No authentication</h3>
+<p>
+                    The current implementation does not include<br>
+                    user accounts, sessions, or multi-user access<br>
+                    controls.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>02 / STORAGE</span>
+<h3>Local JSON persistence</h3>
+<p>
+                    JSON files are suitable for this demonstration,<br>
+                    not a production database or concurrent<br>
+                    multi-user environment.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>03 / REPLAY</span>
+<h3>No external redelivery</h3>
+<p>
+                    Replay currently creates a local event record.<br>
+                    It does not redeliver the original request<br>
+                    to an external destination.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>04 / OPERATIONS</span>
+<h3>No production monitoring</h3>
+<p>
+                    Production monitoring, rate limiting,<br>
+                    and deployment infrastructure have not<br>
+                    been implemented.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>05 / DATA SAFETY</span>
+<h3>Payload handling</h3>
+<p>
+                    Selected headers are redacted, but payload<br>
+                    contents are not comprehensively redacted.<br>
+                    Sensitive test data should not be used.
+                </p>
+</article>
+<article class="rb-feature-card">
+                <span>06 / DEPLOYMENT</span>
+<h3>Local environment</h3>
+<p>
+                    The project is configured for local<br>
+                    development and is not ready to be<br>
+                    exposed as a public service.
+                </p>
+</article></div>
+</section>
+<p>    <!-- 12 — PRODUCTION ROADMAP --></p>
+<section class="rb-section">
+<div class="rb-heading">
+            <span class="rb-kicker">BEYOND THE MVP</span>
+<h2>What comes next.</h2>
+<p>
+                These are planned engineering milestones for<br>
+                evolving Relaybox into a dependable hosted service.
+            </p>
+</div>
+<div class="rb-roadmap-list">
+<article class="rb-roadmap-item">
+<div class="rb-roadmap-index">01</div>
+<div>
+                    <span class="rb-roadmap-label">NEXT PRIORITY</span>
+<h3>Authentication and access control</h3>
+<p>
+                        Introduce user accounts, secure sessions,<br>
+                        endpoint ownership, and access policies.
+                    </p>
+</div>
+</article>
+<article class="rb-roadmap-item">
+<div class="rb-roadmap-index">02</div>
+<div>
+                    <span class="rb-roadmap-label">DATA LAYER</span>
+<h3>Production database</h3>
+<p>
+                        Replace local JSON persistence with a<br>
+                        database designed for durable storage,<br>
+                        concurrent access, and efficient queries.
+                    </p>
+</div>
+</article>
+<article class="rb-roadmap-item">
+<div class="rb-roadmap-index">03</div>
+<div>
+                    <span class="rb-roadmap-label">DELIVERY ENGINE</span>
+<h3>Real webhook delivery and retries</h3>
+<p>
+                        Implement destination configuration,<br>
+                        outbound delivery, retry policies,<br>
+                        delivery tracking, and failure handling.
+                    </p>
+</div>
+</article>
+<article class="rb-roadmap-item">
+<div class="rb-roadmap-index">04</div>
+<div>
+                    <span class="rb-roadmap-label">RELIABILITY</span>
+<h3>Monitoring and observability</h3>
+<p>
+                        Add structured logs, metrics, health<br>
+                        monitoring, and operational visibility.
+                    </p>
+</div>
+</article>
+<article class="rb-roadmap-item">
+<div class="rb-roadmap-index">05</div>
+<div>
+                    <span class="rb-roadmap-label">DEPLOYMENT</span>
+<h3>Hosted infrastructure</h3>
+<p>
+                        Configure HTTPS, secrets management,<br>
+                        backups, deployment automation, and<br>
+                        production environment policies.
+                    </p>
+</div>
+</article></div>
+<p class="rb-api-note">
+            These are planned improvements, not features<br>
+            currently implemented in this demonstration.
+        </p>
+</section>
+<p>    <!-- 13 — WHAT I LEARNED --></p>
+<section class="rb-section">
+<div class="rb-learning">
+            <span class="rb-kicker">REFLECTION</span>
+<h2>What I learned building Relaybox.</h2>
+<ul>
+<li>
+                    Connecting a React and TypeScript frontend<br>
+                    to a Node.js and Express backend.
+                </li>
+<li>
+                    Designing REST API routes for events<br>
+                    and endpoint management.
+                </li>
+<li>
+                    Handling incoming webhook requests<br>
+                    and storing event information.
+                </li>
+<li>
+                    Working with local file persistence<br>
+                    and structured event records.
+                </li>
+<li>
+                    Thinking about input validation,<br>
+                    sensitive headers, and request limits.
+                </li>
+<li>
+                    Documenting technical limitations<br>
+                    and identifying the next engineering steps.
+                </li>
+</ul></div>
+</section>
+<p>    <!-- 14 — PROJECT DISCLOSURE --></p>
+<div class="rb-disclosure">
+        <strong>Project disclosure:</strong><br>
+        Relaybox is an independently built local demonstration<br>
+        project. It is not a commissioned client project or<br>
+        production webhook service. Screenshots and feature<br>
+        descriptions represent the current implementation.<br>
+        Planned improvements are identified separately from<br>
+        existing functionality.
+    </div>
+</div>
+
+                    </div>
+
+                </section>
+
+                <!-- Honest portfolio disclosure -->
+                <aside class="project-disclaimer">
+                    <span class="section-label">A NOTE ON THIS WORK</span>
+
+                    <p>
+                        This project is a portfolio demonstration or product concept.
+                        It is not presented as commissioned client work.
+                    </p>
+                </aside>
+
+                <!-- Contact CTA -->
+                <section class="project-cta" aria-labelledby="project-cta-title">
+
+                    <span class="section-label">HAVE SOMETHING IN MIND?</span>
+
+                    <h2 id="project-cta-title">
+                        Let's build something meaningful.
+                    </h2>
+
+                    <a class="project-cta-link" href="https://stolencenturies.github.io/forge-studio-showcase/contact/">
+                        Start a conversation
+                        <span aria-hidden="true">→</span>
+                    </a>
+
+                </section>
+
+                <!-- Previous / next project navigation -->
+                <nav class="project-pagination" aria-label="Project navigation">
+
+                    <div class="project-pagination-item">
+
+                        
+                            <span class="section-label">PREVIOUS PROJECT</span>
+                            <span class="project-pagination-empty">
+                                You're at the beginning.
+                            </span>
+
+                        
+                    </div>
+
+                    <div class="project-pagination-item project-pagination-next">
+
+                        
+                            <span class="section-label">NEXT PROJECT</span>
+                            <span class="project-pagination-empty">
+                                You've reached the latest project.
+                            </span>
+
+                        
+                    </div>
+
+                </nav>
+
+            </div>
+
+        </article>
+
+    
+</main>
+
+
+<footer class="site-footer">
+    <div class="container footer-main">
+
+        <div class="footer-brand">
+            <a class="brand" href="https://stolencenturies.github.io/forge-studio-showcase/">
+                <span class="brand-mark">F.</span>
+                <span class="brand-name">FORGE<span class="brand-period">.</span></span>
+            </a>
+
+            <p>Ideas deserve to become real products.</p>
+        </div>
+
+        <div class="footer-meta">
+            <span>Independent digital product studio.</span>
+            <span>Built with WordPress.</span>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <p>
+            © 2026            FORGE Studio. All rights reserved.
+        </p>
+        <a href="https://stolencenturies.github.io/forge-studio-showcase/#top">Back to top ↑</a>
+    </div>
+</footer>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/forge-studio/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="forge-studio-main-js" src="https://stolencenturies.github.io/forge-studio-showcase/wp-content/themes/forge-studio/assets/js/main.js?ver=1.0.0"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://stolencenturies.github.io/forge-studio-showcase/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://stolencenturies.github.io/forge-studio-showcase/wp-includes/js/wp-emoji-loader.min.js
+</script>
+</body>
+</html>

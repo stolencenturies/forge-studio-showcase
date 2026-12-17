@@ -1,0 +1,654 @@
+
+/* ==========================================
+   FORGE STUDIO — GLOBAL DESIGN SYSTEM
+   Editorial / Glassmorphism
+========================================== */
+
+:root {
+    --forge-ink: #24251f;
+    --forge-paper: #f6f2e9;
+    --forge-cream: #eee8dc;
+    --forge-white: #fffdf8;
+    --forge-lime: #c6e58a;
+    --forge-olive: #78845b;
+    --forge-muted: #77776d;
+    --forge-border: rgba(36, 37, 31, .13);
+    --forge-glass: rgba(255, 253, 248, .72);
+    --forge-container: 1240px;
+    --forge-radius: 18px;
+    --forge-shadow: 0 18px 55px rgba(49, 43, 29, .09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    margin: 0;
+    background: var(--forge-paper);
+    color: var(--forge-ink);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: min(var(--forge-container), calc(100% - 64px));
+    margin-inline: auto;
+}
+
+::selection {
+    background: var(--forge-lime);
+    color: var(--forge-ink);
+}
+
+/* Accessibility */
+
+.screen-reader-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.skip-link {
+    position: absolute;
+    top: -70px;
+    left: 20px;
+    z-index: 1200;
+    padding: 14px 20px;
+    border-radius: 8px;
+    background: var(--forge-ink);
+    color: white;
+}
+
+.skip-link:focus {
+    top: 15px;
+}
+
+/* Scroll progress */
+
+.scroll-progress {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 1200;
+    height: 3px;
+    pointer-events: none;
+}
+
+.scroll-progress-bar {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--forge-olive);
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+/* ==========================================
+   GLASS NAVIGATION
+========================================== */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 13px 0;
+    background: rgba(246, 242, 233, .72);
+    border-bottom: 1px solid rgba(255, 255, 255, .6);
+    -webkit-backdrop-filter: blur(22px) saturate(150%);
+    backdrop-filter: blur(22px) saturate(150%);
+    transition: background .25s ease, box-shadow .25s ease;
+}
+
+.site-header.is-scrolled {
+    background: rgba(246, 242, 233, .88);
+    box-shadow: 0 8px 30px rgba(49, 43, 29, .07);
+}
+
+.header-inner {
+    min-height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 23px;
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 14px;
+    background: rgba(255, 253, 248, .62);
+    box-shadow:
+        0 5px 22px rgba(49, 43, 29, .045),
+        inset 0 1px 0 rgba(255, 255, 255, .95);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    font-weight: 800;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 9px;
+    background: var(--forge-ink);
+    color: var(--forge-paper);
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.brand-name {
+    font-size: 19px;
+    letter-spacing: -.07em;
+}
+
+.brand-period {
+    color: var(--forge-olive);
+}
+
+.primary-navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-list a {
+    color: #66665c;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color .2s ease;
+}
+
+.nav-list a:hover,
+.nav-list .current-menu-item > a {
+    color: var(--forge-ink);
+}
+
+.header-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 13px 17px;
+    border: 1px solid rgba(36, 37, 31, .12);
+    border-radius: 8px;
+    background: var(--forge-ink);
+    color: var(--forge-white);
+    font-size: 12px;
+    font-weight: 650;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.header-cta:hover {
+    background: var(--forge-lime);
+    color: var(--forge-ink);
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    width: 43px;
+    height: 43px;
+    padding: 10px;
+    border: 1px solid var(--forge-border);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, .5);
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin: 5px 0;
+    background: var(--forge-ink);
+    transition: transform .2s ease;
+}
+
+.menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(3.5px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-3.5px) rotate(-45deg);
+}
+
+/* ==========================================
+   GLOBAL TYPOGRAPHY
+========================================== */
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--forge-ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--forge-olive);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+}
+
+/* General content */
+
+.content-area {
+    min-height: 55vh;
+    padding-block: 90px;
+}
+
+.content-card {
+    max-width: 850px;
+    padding: 35px;
+    border: 1px solid rgba(255, 255, 255, .85);
+    border-radius: var(--forge-radius);
+    background: var(--forge-glass);
+    box-shadow: var(--forge-shadow);
+}
+
+.entry-title {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 6vw, 68px);
+    font-weight: 400;
+    letter-spacing: -.045em;
+    line-height: 1.08;
+}
+
+.entry-content {
+    color: var(--forge-muted);
+    line-height: 1.9;
+}
+
+.entry-content img {
+    border-radius: 12px;
+}
+
+.empty-state {
+    padding-block: 70px;
+}
+
+.empty-state h1 {
+    font-size: clamp(40px, 7vw, 76px);
+}
+
+/* ==========================================
+   GLASS SURFACES
+========================================== */
+
+.glass-panel {
+    border: 1px solid rgba(255, 255, 255, .82);
+    border-radius: var(--forge-radius);
+    background: var(--forge-glass);
+    box-shadow:
+        0 16px 45px rgba(49, 43, 29, .07),
+        inset 0 1px 0 rgba(255, 255, 255, .95);
+    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.button-primary,
+.button-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 16px 21px;
+    border-radius: 7px;
+    background: var(--forge-ink);
+    color: var(--forge-white);
+    font-size: 12px;
+    font-weight: 700;
+    transition: transform .2s ease, background .2s ease;
+}
+
+.button-primary:hover,
+.button-dark:hover {
+    transform: translateY(-3px);
+    background: var(--forge-olive);
+    color: white;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.site-footer {
+    position: relative;
+    overflow: hidden;
+    padding-top: 90px;
+    background: #262820;
+    color: var(--forge-white);
+}
+
+.footer-main {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 45px;
+    padding-bottom: 75px;
+}
+
+.footer-brand .brand-name {
+    color: var(--forge-white);
+}
+
+.footer-brand .brand-mark {
+    background: var(--forge-lime);
+    color: var(--forge-ink);
+}
+
+.footer-brand p {
+    max-width: 300px;
+    margin-top: 22px;
+    color: #c3c2b7;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    line-height: 1.45;
+}
+
+.footer-meta {
+    display: grid;
+    gap: 12px;
+    color: #b4b4a9;
+    font-size: 12px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-block: 22px;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+    color: #aaa99e;
+    font-size: 11px;
+}
+
+.footer-bottom a {
+    color: var(--forge-lime);
+    transition: opacity .2s ease;
+}
+
+.footer-bottom a:hover {
+    opacity: .7;
+}
+
+/* ==========================================
+   CONTACT FORM — PRESERVED
+========================================== */
+
+.forge-contact-form-wrap {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+}
+
+.forge-contact-form {
+    display: grid;
+    gap: 24px;
+}
+
+.forge-form-field {
+    display: grid;
+    gap: 9px;
+}
+
+.forge-form-field label {
+    color: var(--forge-ink);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.forge-form-field input,
+.forge-form-field select,
+.forge-form-field textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid rgba(36, 37, 31, .15);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, .75);
+    color: var(--forge-ink);
+    font: inherit;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.forge-form-field input:focus:not(:focus-visible),
+.forge-form-field select:focus:not(:focus-visible),
+.forge-form-field textarea:focus:not(:focus-visible) {
+    outline: none;
+}
+
+.forge-form-field input:focus,
+.forge-form-field select:focus,
+.forge-form-field textarea:focus {
+    border-color: var(--forge-olive);
+    box-shadow: 0 0 0 3px rgba(120, 132, 91, .13);
+}
+
+.forge-form-field textarea {
+    resize: vertical;
+}
+
+.forge-submit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: fit-content;
+    padding: 16px 25px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--forge-ink);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform .2s ease, background .2s ease;
+}
+
+.forge-submit-button:hover {
+    transform: translateY(-2px);
+    background: var(--forge-olive);
+}
+
+.forge-form-message {
+    margin-bottom: 24px;
+    padding: 16px;
+    border-radius: 9px;
+}
+
+.forge-form-success {
+    background: #edf5df;
+    color: #354b20;
+}
+
+.forge-form-error {
+    background: #fff0ed;
+    color: #812c1e;
+}
+
+.forge-honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* ==========================================
+   MOTION
+========================================== */
+
+.js-motion .forge-reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition:
+        opacity .7s ease,
+        transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+
+.js-motion .forge-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Focus states */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--forge-olive);
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   RESPONSIVE NAVIGATION
+========================================== */
+
+@media (max-width: 760px) {
+    .container {
+        width: min(100% - 36px, var(--forge-container));
+    }
+
+    .site-header {
+        padding: 9px 0;
+    }
+
+    .header-inner {
+        min-height: 58px;
+        padding-inline: 14px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .primary-navigation {
+        display: none;
+        position: absolute;
+        top: calc(100% + 9px);
+        left: 18px;
+        right: 18px;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 20px;
+        padding: 24px;
+        border: 1px solid rgba(255, 255, 255, .85);
+        border-radius: 14px;
+        background: rgba(255, 253, 248, .92);
+        box-shadow: var(--forge-shadow);
+        -webkit-backdrop-filter: blur(24px);
+        backdrop-filter: blur(24px);
+    }
+
+    .primary-navigation.is-open {
+        display: flex;
+    }
+
+    .nav-list {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 19px;
+    }
+
+    .nav-list a {
+        display: block;
+        padding: 5px 0;
+        font-size: 15px;
+    }
+
+    .header-cta {
+        justify-content: space-between;
+    }
+
+    .footer-main,
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+    .footer-main {
+        gap: 30px;
+    }
+
+    .content-area {
+        padding-block: 55px;
+    }
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .js-motion .forge-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
